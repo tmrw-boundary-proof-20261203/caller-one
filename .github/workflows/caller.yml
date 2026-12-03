@@ -6,4 +6,4 @@ jobs:
   observe:
     permissions:
       id-token: write
-    uses: tmrw-boundary-proof-20261203/trusted/.github/workflows/claims-proof.yml@5abe77e2acf03b74035af879aea6a44ab6f2f2cc
+    uses: tmrw-boundary-proof-20261203/trusted/.github/workflows/claims-proof.yml@36f0fd934ef42d370b3272e6b6262abc77d5edb8
